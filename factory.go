@@ -23,10 +23,6 @@ func NewFactory() receiver.Factory {
 	)
 }
 
-func createDefaultConfig() component.Config {
-	return &Config{}
-}
-
 func createMetricsReceiver(
 	ctx context.Context,
 	set receiver.Settings,

@@ -1,6 +1,6 @@
-module bou.ke/exitonreparentextension
+module bou.ke/wifireceiver
 
-go 1.25.0
+go 1.24.0
 
 require (
 	github.com/mdlayher/wifi v0.6.0
